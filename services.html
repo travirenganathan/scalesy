@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — SCALESY | Founder-led Growth Consultancy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .bento-card {
+      background: #141821;
+      border: 1px solid var(--border);
+      padding: 2rem;
+    }
+    .bento-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.65rem;
+      padding-right: 0;
+    }
+    .bento-card p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-bottom: 1.5rem;
+    }
+    .deliverable-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.6rem 1.25rem;
+    }
+    .deliverable-grid li {
+      font-size: 0.88rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .deliverable-grid li::before {
+      content: "✓";
+      color: var(--gold-bright);
+      font-weight: 700;
+    }
+    @media (max-width: 640px) {
+      .deliverable-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Scalesy Home">
+        <div class="brand-logo-wrap"><img src="Logo Black.PNG" alt="Scalesy Logo" /></div>
+        <span class="brand-name">SCALESY</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <div class="nav-dropdown">
+          <a href="services.html" class="active">Services &#9662;</a>
+          <div class="nav-dropdown-menu">
+            <a href="#brand-positioning">Brand Positioning</a>
+            <a href="#founder-branding">Founder Personal Branding</a>
+            <a href="#content-strategy">Content Strategy &amp; Production</a>
+            <a href="#paid-acquisition">Paid Acquisition</a>
+            <a href="#landing-pages">Landing Pages &amp; CRO</a>
+            <a href="#crm-automation">CRM &amp; Marketing Automation</a>
+            <a href="#analytics">Analytics &amp; Growth Reporting</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="section" style="padding-block: clamp(5rem, 9vw, 7.5rem) clamp(3.5rem, 6vw, 5rem); background: radial-gradient(circle at 50% 0%, rgba(234, 179, 8, 0.08), transparent 60%);">
+      <div class="container" style="max-width: 860px; text-align: center;">
+        <div class="reveal">
+          <span class="eyebrow">Services &amp; Deliverables</span>
+          <h1 class="hero-title" style="margin-bottom: 1.25rem;">Everything your business needs to <em style="color: var(--gold-bright); font-style: normal;">build and sustain</em> growth.</h1>
+          <p class="lead" style="margin: 0 auto; max-width: 660px;">
+            From defining your brand to managing customer acquisition and improving conversions, we connect the capabilities that move your business forward.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · POSITION -->
+    <section id="position" class="section section--alt">
+      <div class="container">
+        <div class="reveal" style="max-width: 720px;">
+          <span class="eyebrow">POSITION</span>
+          <h2 style="margin-bottom: 0.75rem;">Build a brand people recognise, understand and trust.</h2>
+          <p class="lead">Establish clear market differentiation and founder authority before scaling acquisition.</p>
+        </div>
+        <div class="growth-bento">
+          <article id="brand-positioning" class="bento-card reveal">
+            <span class="bento-tag">Brand Positioning</span>
+            <h3>Build a clear and differentiated market identity.</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>Outcome:</strong> Customers immediately understand what you do, who you serve, and why they should choose you over competitors.</p>
+            <ul class="deliverable-grid">
+              <li>Market &amp; competitor research</li>
+              <li>Target audience definition</li>
+              <li>Brand positioning</li>
+              <li>Brand messaging</li>
+              <li>Value proposition</li>
+              <li>Brand communication direction</li>
+            </ul>
+          </article>
+          <article id="founder-branding" class="bento-card reveal">
+            <span class="bento-tag">Founder Personal Branding</span>
+            <h3>Turn the founder's perspective into a recognisable identity.</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>Outcome:</strong> Build personal authority and trust so inbound leads come to you directly through LinkedIn and Instagram.</p>
+            <ul class="deliverable-grid">
+              <li>Personal brand positioning</li>
+              <li>Content pillars</li>
+              <li>LinkedIn &amp; Instagram strategy</li>
+              <li>Founder content planning</li>
+              <li>Content development</li>
+              <li>Personal brand growth strategy</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · ATTRACT -->
+    <section id="attract" class="section">
+      <div class="container">
+        <div class="reveal" style="max-width: 720px;">
+          <span class="eyebrow">ATTRACT</span>
+          <h2 style="margin-bottom: 0.75rem;">Reach the right audience with relevant content and campaigns.</h2>
+          <p class="lead">Combine purposeful content with performance-driven paid acquisition.</p>
+        </div>
+        <div class="growth-bento">
+          <article id="content-strategy" class="bento-card reveal">
+            <span class="bento-tag">Content Strategy &amp; Production</span>
+            <h3>Create content with a clear purpose across the customer journey.</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>Outcome:</strong> Consistent, high-value content that educates your audience and moves them toward an enquiry.</p>
+            <ul class="deliverable-grid">
+              <li>Content strategy</li>
+              <li>Content calendars</li>
+              <li>Creative direction</li>
+              <li>Social media content</li>
+              <li>Short-form video production</li>
+              <li>Copywriting</li>
+              <li>Content performance analysis</li>
+            </ul>
+          </article>
+          <article id="paid-acquisition" class="bento-card reveal">
+            <span class="bento-tag">Paid Acquisition</span>
+            <h3>Generate qualified traffic and leads through paid campaigns.</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>Outcome:</strong> Predictable, measurable lead flow from Meta and Google ads without wasted ad spend.</p>
+            <ul class="deliverable-grid">
+              <li>Campaign strategy</li>
+              <li>Audience research</li>
+              <li>Ad creative direction</li>
+              <li>Campaign setup</li>
+              <li>Meta &amp; Google advertising</li>
+              <li>Performance optimisation</li>
+              <li>Campaign reporting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · CONVERT -->
+    <section id="convert" class="section section--alt">
+      <div class="container">
+        <div class="reveal" style="max-width: 720px;">
+          <span class="eyebrow">CONVERT</span>
+          <h2 style="margin-bottom: 0.75rem;">Turn attention and interest into meaningful business outcomes.</h2>
+          <p class="lead">Design digital experiences built to convert visitors into qualified enquiries.</p>
+        </div>
+        <div class="growth-bento" style="grid-template-columns: 1fr;">
+          <article id="landing-pages" class="bento-card reveal">
+            <span class="bento-tag">Landing Pages &amp; CRO</span>
+            <h3>Create digital experiences designed to convert.</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>Outcome:</strong> Turn more of your existing website and ad traffic into booked calls and enquiries.</p>
+            <ul class="deliverable-grid">
+              <li>Landing page strategy</li>
+              <li>Wireframes</li>
+              <li>Design &amp; development</li>
+              <li>Conversion copywriting</li>
+              <li>Form optimisation</li>
+              <li>Conversion tracking</li>
+              <li>A/B testing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · COMPOUND -->
+    <section id="compound" class="section">
+      <div class="container">
+        <div class="reveal" style="max-width: 720px;">
+          <span class="eyebrow">COMPOUND</span>
+          <h2 style="margin-bottom: 0.75rem;">Build systems that make growth measurable and repeatable.</h2>
+          <p class="lead">Connect CRM workflows, automation, and analytics so growth compounds over time.</p>
+        </div>
+        <div class="growth-bento">
+          <article id="crm-automation" class="bento-card reveal">
+            <span class="bento-tag">CRM &amp; Marketing Automation</span>
+            <h3>Build structured processes for managing and nurturing leads.</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>Outcome:</strong> Zero lost leads—every enquiry is tracked, followed up automatically, and nurtured to close.</p>
+            <ul class="deliverable-grid">
+              <li>CRM setup</li>
+              <li>Lead workflows</li>
+              <li>Automated follow-ups</li>
+              <li>Lead nurturing</li>
+              <li>Customer journey automation</li>
+              <li>Workflow optimisation</li>
+            </ul>
+          </article>
+          <article id="analytics" class="bento-card reveal">
+            <span class="bento-tag">Analytics &amp; Growth Reporting</span>
+            <h3>Turn marketing data into actionable business insights.</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>Outcome:</strong> Clear visibility into what's driving revenue so every marketing decision is backed by data.</p>
+            <ul class="deliverable-grid">
+              <li>Analytics setup</li>
+              <li>Conversion tracking</li>
+              <li>Performance dashboards</li>
+              <li>Campaign reporting</li>
+              <li>KPI monitoring</li>
+              <li>Growth insights</li>
+              <li>Strategic recommendations</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--alt">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">Next Steps</span>
+          <h2>Let's identify what your business needs next.</h2>
+        </div>
+        <div class="reveal">
+          <p class="lead" style="margin-bottom: 1.75rem;">Start a conversation with Scalesy.</p>
+          <a href="contact.html" class="btn btn--primary">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+        <p>Let's build something that grows. &copy; 2026 Scalesy. All rights reserved.</p>
+        <div><a href="index.html">Back to Home</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
